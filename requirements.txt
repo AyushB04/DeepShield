@@ -3,4 +3,4 @@ torch
 torchvision
 facenet-pytorch
 opencv-python-headless
-numpy
+numpy>=2.1.0
